@@ -7,10 +7,9 @@ Static GitHub Pages portfolio for Saim Sameer, a senior Computer Science student
 - `index.html` is the home page with a short intro and selected projects.
 - `projects.html` lists every project with search and filter buttons.
 - `skills.html` groups languages, frameworks, and tools, and shows which projects use them.
-- `contact.html` has email, GitHub, LinkedIn, and resume links.
+- `contact.html` has email, GitHub, and LinkedIn links.
 - `style.css` contains the responsive layout and visual styling.
 - `script.js` runs the project search and filters.
-- `resume.pdf` is the public resume. It leaves out home address and phone number.
 - `favicon.svg` is the browser tab icon.
 - `404.html` is shown by GitHub Pages for missing pages. It uses root paths (`/style.css`) so it works at any URL depth.
 - `robots.txt` and `sitemap.xml` help search engines find every page. Update `lastmod` in the sitemap when a page changes.
@@ -28,4 +27,3 @@ Open `index.html` in a browser. No build step or package installation is require
 - Keep the skills language honest: Java is the strongest foundation, while other languages and frameworks are familiar through projects.
 - Update the project cards when featured repositories or live demo URLs change.
 - Bump the `?v=` number on `style.css` in every page after changing styles, so browsers load the new version.
-- When the resume changes, export a new `resume.pdf` without home address or phone number.
