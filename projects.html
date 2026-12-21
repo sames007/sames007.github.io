@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Saim Sameer">
     <meta name="twitter:card" content="summary">
     <title>Projects | Saim Sameer</title>
-    <link rel="stylesheet" href="style.css?v=25">
+    <link rel="stylesheet" href="style.css?v=26">
     <script src="script.js?v=4" defer></script>
 </head>
 <body>
@@ -184,10 +184,57 @@
 
         <div class="project-group">
             <div class="group-head">
-                <h2>More projects</h2>
-                <p>Desktop apps, simulations, and a team game.</p>
+                <h2>Team senior project</h2>
+                <p>Built with four classmates. Windows build available.</p>
             </div>
-            <div class="card-grid cols-4">
+            <article class="card is-wide" data-tags="game unity csharp team multiplayer netcode relay procedural download windows">
+                <div class="card-gallery">
+                    <div class="card-media">
+                        <img src="image/projects/escape-4-now.webp" alt="Escape 4 Now Survival mode on a generated outdoor campus" width="960" height="600" loading="lazy" decoding="async">
+                    </div>
+                    <ul class="thumbs" aria-label="Other game modes">
+                        <li><img src="image/projects/escape-4-now-race.webp" alt="Race mode in a generated school" width="480" height="300" loading="lazy" decoding="async"><span>Race</span></li>
+                        <li><img src="image/projects/escape-4-now-king-of-the-hill.webp" alt="King of the Hill in the gym arena" width="480" height="300" loading="lazy" decoding="async"><span>King of the Hill</span></li>
+                        <li><img src="image/projects/escape-4-now-hot-potato.webp" alt="Hot Potato in the auditorium arena" width="480" height="300" loading="lazy" decoding="async"><span>Hot Potato</span></li>
+                    </ul>
+                </div>
+                <div class="card-body">
+                    <p class="card-kicker"><span>Multiplayer party game</span><span>C# / Unity</span></p>
+                    <h3>Escape 4 Now</h3>
+                    <p>
+                        A party game for 1 to 4 players set in a school, with four modes: Race, Survival,
+                        King of the Hill, and Hot Potato. Every match generates a new map, bots fill empty
+                        seats, and accounts save stats to leaderboards. Play on one computer or online with a join code.
+                    </p>
+                    <p class="card-subhead">What I built</p>
+                    <ul class="points">
+                        <li>Maps and map generation, the turn system, and Survival mode with its puzzles</li>
+                        <li>Same-computer and online multiplayer with Netcode and Unity Relay</li>
+                        <li>Events, both arena modes, bot behavior, and music and sound</li>
+                    </ul>
+                    <ul class="tags" aria-label="Technologies">
+                        <li>C#</li>
+                        <li>Unity</li>
+                        <li>Netcode</li>
+                        <li>Unity Relay</li>
+                        <li>Cloud Save</li>
+                        <li>Input System</li>
+                    </ul>
+                    <div class="card-links">
+                        <a class="btn btn-primary" href="https://github.com/Cobin-Black/Escape_4_Now/releases/latest" target="_blank" rel="noopener noreferrer">Download <span aria-hidden="true">↗</span></a>
+                        <a class="btn btn-ghost" href="https://github.com/Cobin-Black/Escape_4_Now" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+                        <p class="note">Windows .zip on GitHub Releases</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="project-group">
+            <div class="group-head">
+                <h2>More projects</h2>
+                <p>Java and JavaFX desktop apps.</p>
+            </div>
+            <div class="card-grid cols-3">
                 <article class="card" data-tags="java desktop pathfinding">
                     <div class="card-media">
                         <img src="image/projects/mazemind.webp" alt="MazeMind auto-solving a maze with the route highlighted" width="960" height="600" loading="lazy" decoding="async">
@@ -253,32 +300,6 @@
                         </ul>
                         <div class="card-links">
                             <a href="https://github.com/sames007/ElevatorSimulation" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="card" data-tags="game unity csharp team multiplayer netcode relay shaderlab hlsl procedural">
-                    <div class="card-media is-placeholder" aria-hidden="true">
-                        <span class="media-badge">Team project</span>
-                        <p class="placeholder-title">Escape 4 Now</p>
-                        <p class="placeholder-note">Unity · In development</p>
-                    </div>
-                    <div class="card-body">
-                        <p class="card-kicker"><span>Team senior project</span><span>C# / Unity</span></p>
-                        <h3>Escape 4 Now</h3>
-                        <p>
-                            Escape room party game for 1 to 4 players with Race, Survival, King of the Hill,
-                            and Hot Potato modes, procedurally generated maps, bots, and online rooms.
-                        </p>
-                        <ul class="tags" aria-label="Technologies">
-                            <li>C#</li>
-                            <li>Unity</li>
-                            <li>Netcode</li>
-                            <li>Unity Relay</li>
-                            <li>Input System</li>
-                        </ul>
-                        <div class="card-links">
-                            <a href="https://github.com/Cobin-Black/Escape_4_Now" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
                 </article>
