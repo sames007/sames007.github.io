@@ -27,3 +27,9 @@ Open `index.html` in a browser. No build step or package installation is require
 - Keep the skills language honest: Java is the strongest foundation, while other languages and frameworks are familiar through projects.
 - Update the project cards when featured repositories or live demo URLs change.
 - Bump the `?v=` number on `style.css` in every page after changing styles, so browsers load the new version.
+
+## Public downloads
+
+- Saim-Sameer-Resume.pdf is the public, one-page résumé linked from Home and Contact. Keep application copies with phone numbers and street addresses outside this repository.
+- The media directory contains silent H.264 walkthroughs adapted from the MazeMind, TaskManagerApp and Elevator Simulation project GIFs. Each Java card links directly to an MP4. With JavaScript enabled a shared dialog plays the video and displays a text description.
+- Keep engineering notes, durations and video descriptions in projects.html in sync with the source projects. Update the script version in projects.html when the search or player code changes.

@@ -476,7 +476,8 @@ input:focus-visible {
     transform: translateY(-3px);
 }
 
-.card[hidden] {
+/* Keep hidden cards out of the layout at tablet and phone breakpoints. */
+.card-grid .card[hidden] {
     display: none;
 }
 
@@ -1261,10 +1262,26 @@ input:focus-visible {
     }
 
     .profile-card {
-        grid-template-columns: 110px minmax(0, 1fr);
+        align-items: start;
+        grid-template-columns: 88px minmax(0, 1fr);
+    }
+
+    .profile-card .portrait {
+        aspect-ratio: 1;
+        border-radius: 50%;
+        height: 72px;
+        margin: 1rem 0 0 1rem;
+        width: 72px;
+    }
+
+    .card-links a:not(.btn) {
+        align-items: center;
+        display: inline-flex;
+        min-height: 44px;
     }
 
     .profile-body {
+        border-left: 0;
         padding: 0.9rem 1rem;
     }
 
@@ -1316,4 +1333,77 @@ input:focus-visible {
     .card:hover .card-media img {
         transform: none;
     }
+}
+
+/* Public résumé and project walkthroughs */
+.file-type {
+    color: var(--accent);
+    font-size: 0.75rem;
+    letter-spacing: 0.045em;
+}
+
+.challenge {
+    border-left: 2px solid var(--accent);
+    padding-left: 0.8rem;
+    margin-block: 0.25rem;
+}
+
+.challenge h4 {
+    font-size: 0.93rem;
+    margin-bottom: 0.25rem;
+}
+
+.challenge p {
+    font-size: 0.9rem;
+}
+
+.demo-links .btn {
+    min-height: 44px;
+    flex: 1 0 auto;
+    white-space: nowrap;
+}
+
+.demo-dialog {
+    margin: auto;
+    width: min(94vw, 1080px);
+    max-height: 94dvh;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    color: var(--text);
+    overscroll-behavior: contain;
+}
+
+.demo-dialog::backdrop {
+    background: rgb(0 0 0 / 80%);
+}
+
+.demo-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.65rem 1rem;
+}
+
+.demo-heading h2 {
+    font-size: 1.12rem;
+}
+
+.demo-heading button {
+    cursor: pointer;
+    font: inherit;
+}
+
+.demo-dialog video {
+    display: block;
+    background: black;
+    width: 100%;
+    max-height: 68dvh;
+}
+
+.demo-dialog p {
+    color: var(--muted);
+    padding: 0.9rem 1rem;
+    font-size: 0.94rem;
 }

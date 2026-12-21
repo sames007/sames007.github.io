@@ -26,8 +26,8 @@
     <meta property="og:image:alt" content="Saim Sameer">
     <meta name="twitter:card" content="summary">
     <title>Projects | Saim Sameer</title>
-    <link rel="stylesheet" href="style.css?v=26">
-    <script src="script.js?v=4" defer></script>
+    <link rel="stylesheet" href="style.css?v=28">
+    <script src="script.js?v=6" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
@@ -49,17 +49,17 @@
 <main id="content">
     <section class="container page-head" aria-labelledby="projects-title">
         <p class="eyebrow">Selected projects</p>
-        <h1 id="projects-title">Things I have built.</h1>
+        <h1 id="projects-title">Explore my projects.</h1>
         <p class="lead">
-            A selection of my strongest desktop, web, AI, and real-time projects. The live ones
-            are up top, so you can try them in your browser. The rest of my work is on
+            Try three web apps, watch the Java demos or explore the multiplayer game I built
+            with four classmates. You can find more projects on
             <a class="inline-link" href="https://github.com/sames007?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>.
         </p>
         <ul class="stats">
             <li><strong>7</strong> featured here</li>
             <li><strong>3</strong> live demos</li>
             <li><strong>5</strong> languages used</li>
-            <li><strong>1</strong> team project</li>
+            <li><strong>3</strong> video demos</li>
         </ul>
     </section>
 
@@ -86,7 +86,7 @@
                 <p>Open these in your browser, no install needed.</p>
             </div>
             <div class="card-grid cols-3">
-                <article class="card" data-tags="web live realtime javascript csharp html css aspnet signalr webrtc mediapipe docker render">
+                <article id="collaboard-rooms" class="card" data-tags="web live realtime javascript csharp html css aspnet signalr webrtc mediapipe docker render">
                     <div class="card-media">
                         <span class="media-badge is-live">Live</span>
                         <img src="image/projects/collaboard-rooms.webp" alt="Collaboard Rooms with the whiteboard open and the virtual background picker" width="960" height="600" loading="lazy" decoding="async">
@@ -95,13 +95,13 @@
                         <p class="card-kicker"><span>Real-time collaboration</span><span>JavaScript / C#</span></p>
                         <h3>Collaboard Rooms</h3>
                         <p>
-                            Collaboration rooms with SignalR chat, WebRTC video, screen sharing,
-                            local recording, virtual backgrounds, and a shared whiteboard.
+                            My part of a team project includes SignalR chat, WebRTC video, screen sharing,
+                            local recording and virtual backgrounds.
                         </p>
-                        <ul class="points">
-                            <li>Real-time messaging and peer video workflow</li>
-                            <li>Room-based controls and deployment packaging</li>
-                        </ul>
+                        <div class="challenge">
+                            <h4>Switching video sources</h4>
+                            <p>To keep the call connected during screen sharing, I replaced the outgoing WebRTC video track and restored the camera track when sharing ended.</p>
+                        </div>
                         <ul class="tags" aria-label="Technologies">
                             <li>JavaScript</li>
                             <li>C#</li>
@@ -111,14 +111,14 @@
                             <li>Docker</li>
                         </ul>
                         <div class="card-links">
-                            <a class="btn btn-primary" href="https://collaboard-rooms.onrender.com/index.html#room=portfolio-demo" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
-                            <a class="btn btn-ghost" href="https://github.com/sames007/Collaboard_Rooms" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+                            <a aria-label="Live demo for Collaboard Rooms" class="btn btn-primary" href="https://collaboard-rooms.onrender.com/index.html#room=portfolio-demo" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                            <a aria-label="Code for Collaboard Rooms" class="btn btn-ghost" href="https://github.com/sames007/Collaboard_Rooms" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
                             <p class="note">May take a few seconds to start</p>
                         </div>
                     </div>
                 </article>
 
-                <article class="card" data-tags="web live ai typescript javascript css nextjs react tailwind firebase firestore storage gemini openlibrary">
+                <article id="studybuddy" class="card" data-tags="web live ai typescript javascript css nextjs react tailwind firebase firestore storage gemini openlibrary">
                     <div class="card-media">
                         <span class="media-badge is-live">Live</span>
                         <img src="image/projects/studybuddy.webp" alt="StudyBuddy home page" width="960" height="600" loading="lazy" decoding="async">
@@ -130,10 +130,10 @@
                             Study assistant with Firebase Authentication, saved study history,
                             AI tutoring, note summaries, flashcards, quizzes, and book search.
                         </p>
-                        <ul class="points">
-                            <li>Auth-aware app flow and saved user data</li>
-                            <li>AI feature design with limits and structured outputs</li>
-                        </ul>
+                        <div class="challenge">
+                            <h4>Checking generated quizzes</h4>
+                            <p>A quiz can’t display a missing answer. I defined the fields each question needs and checked the AI response against that structure before showing it.</p>
+                        </div>
                         <ul class="tags" aria-label="Technologies">
                             <li>TypeScript</li>
                             <li>Next.js</li>
@@ -142,13 +142,13 @@
                             <li>Gemini API</li>
                         </ul>
                         <div class="card-links">
-                            <a class="btn btn-primary" href="https://studybuddy-backend--studybuddy-4f855.us-central1.hosted.app" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
-                            <a class="btn btn-ghost" href="https://github.com/sames007/StudyBuddy" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+                            <a aria-label="Live demo for StudyBuddy" class="btn btn-primary" href="https://studybuddy-backend--studybuddy-4f855.us-central1.hosted.app" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                            <a aria-label="Code for StudyBuddy" class="btn btn-ghost" href="https://github.com/sames007/StudyBuddy" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
                 </article>
 
-                <article class="card" data-tags="web live ai javascript python css nextjs react node express socketio tailwind recharts gemini alphavantage coingecko newsapi docker render dashboard">
+                <article id="nextrade" class="card" data-tags="web live ai javascript python css nextjs react node express socketio tailwind recharts gemini alphavantage coingecko newsapi docker render dashboard">
                     <div class="card-media">
                         <span class="media-badge is-live">Live</span>
                         <img src="image/projects/nextrade.webp" alt="NexTrade dashboard with market search and AI summary" width="960" height="600" loading="lazy" decoding="async">
@@ -160,10 +160,10 @@
                             Educational dashboard for stocks, crypto, financial news, watchlists,
                             quote updates, alerts, and AI explanations.
                         </p>
-                        <ul class="points">
-                            <li>Provider-backed data display</li>
-                            <li>Dashboard navigation and alerts</li>
-                        </ul>
+                        <div class="challenge">
+                            <h4>Handling missing quotes</h4>
+                            <p>A market data provider can go offline. I added backup sources and labeled the provider so readers can tell where a price came from.</p>
+                        </div>
                         <ul class="tags" aria-label="Technologies">
                             <li>JavaScript</li>
                             <li>Python</li>
@@ -172,8 +172,8 @@
                             <li>Socket.IO</li>
                         </ul>
                         <div class="card-links">
-                            <a class="btn btn-primary" href="https://nextrade-jgp0.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
-                            <a class="btn btn-ghost" href="https://github.com/sames007/NexTrade" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+                            <a aria-label="Live demo for NexTrade" class="btn btn-primary" href="https://nextrade-jgp0.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                            <a aria-label="Code for NexTrade" class="btn btn-ghost" href="https://github.com/sames007/NexTrade" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
                             <p class="note">May take a few seconds to start</p>
                         </div>
                     </div>
@@ -187,7 +187,7 @@
                 <h2>Team senior project</h2>
                 <p>Built with four classmates. Windows build available.</p>
             </div>
-            <article class="card is-wide" data-tags="game unity csharp team multiplayer netcode relay procedural download windows">
+            <article id="escape-4-now" class="card is-wide" data-tags="game unity csharp team multiplayer netcode relay procedural download windows">
                 <div class="card-gallery">
                     <div class="card-media">
                         <img src="image/projects/escape-4-now.webp" alt="Escape 4 Now Survival mode on a generated outdoor campus" width="960" height="600" loading="lazy" decoding="async">
@@ -203,15 +203,18 @@
                     <h3>Escape 4 Now</h3>
                     <p>
                         A party game for 1 to 4 players set in a school, with four modes: Race, Survival,
-                        King of the Hill, and Hot Potato. Every match generates a new map, bots fill empty
-                        seats, and accounts save stats to leaderboards. Play on one computer or online with a join code.
+                        King of the Hill, and Hot Potato. Bots fill empty seats, and each mode has its own leaderboard. Play on one computer or online with a join code.
                     </p>
-                    <p class="card-subhead">What I built</p>
+                    <p class="card-subhead">My contributions</p>
                     <ul class="points">
                         <li>Maps and map generation, the turn system, and Survival mode with its puzzles</li>
                         <li>Same-computer and online multiplayer with Netcode and Unity Relay</li>
                         <li>Events, both arena modes, bot behavior, and music and sound</li>
                     </ul>
+                    <div class="challenge">
+                        <h4>Connecting remote players</h4>
+                        <p>Local players share a computer, but remote players need a way to join the same match. I worked on multiplayer using Unity Relay and Netcode so friends could connect with a join code.</p>
+                    </div>
                     <ul class="tags" aria-label="Technologies">
                         <li>C#</li>
                         <li>Unity</li>
@@ -221,8 +224,8 @@
                         <li>Input System</li>
                     </ul>
                     <div class="card-links">
-                        <a class="btn btn-primary" href="https://github.com/Cobin-Black/Escape_4_Now/releases/latest" target="_blank" rel="noopener noreferrer">Download <span aria-hidden="true">↗</span></a>
-                        <a class="btn btn-ghost" href="https://github.com/Cobin-Black/Escape_4_Now" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+                        <a aria-label="Download for Escape 4 Now" class="btn btn-primary" href="https://github.com/Cobin-Black/Escape_4_Now/releases/latest" target="_blank" rel="noopener noreferrer">Download <span aria-hidden="true">↗</span></a>
+                        <a aria-label="Code for Escape 4 Now" class="btn btn-ghost" href="https://github.com/Cobin-Black/Escape_4_Now" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
                         <p class="note">Windows .zip on GitHub Releases</p>
                     </div>
                 </div>
@@ -231,11 +234,11 @@
 
         <div class="project-group">
             <div class="group-head">
-                <h2>More projects</h2>
-                <p>Java and JavaFX desktop apps.</p>
+                <h2>Java desktop projects</h2>
+                <p>Watch a short silent walkthrough or explore the code.</p>
             </div>
             <div class="card-grid cols-3">
-                <article class="card" data-tags="java desktop pathfinding">
+                <article id="mazemind" class="card" data-tags="java video demo desktop pathfinding">
                     <div class="card-media">
                         <img src="image/projects/mazemind.webp" alt="MazeMind auto-solving a maze with the route highlighted" width="960" height="600" loading="lazy" decoding="async">
                     </div>
@@ -246,18 +249,25 @@
                             Java desktop maze app with manual controls, custom maze and character images,
                             collision checks, route previews, and A* auto-solving.
                         </p>
+                        <div class="challenge">
+                            <h4>Avoiding wall corners</h4>
+                            <p>A diagonal step could cut through the corner of a wall. I checked the neighboring pixels before allowing that move in the A* solver.</p>
+                        </div>
                         <ul class="tags" aria-label="Technologies">
                             <li>Java</li>
                             <li>Desktop UI</li>
                             <li>A*</li>
                         </ul>
-                        <div class="card-links">
-                            <a href="https://github.com/sames007/MazeMind" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+                        <div class="card-links demo-links">
+                            <a class="btn btn-primary" href="media/mazemind.mp4" data-demo
+                               aria-label="Watch demo for MazeMind (0:07)"
+                               data-description="The solver draws a route from the left side of the maze to the goal on the right. The car follows the route through the turns without crossing a wall."><span aria-hidden="true">▶</span> Watch demo · 0:07</a>
+                            <a aria-label="Code for MazeMind" href="https://github.com/sames007/MazeMind" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
                 </article>
 
-                <article class="card" data-tags="java desktop javafx css sql csv gemini maven ai productivity">
+                <article id="taskmanager" class="card" data-tags="java video demo desktop javafx css sql csv gemini maven ai productivity">
                     <div class="card-media">
                         <img src="image/projects/taskmanager.webp" alt="TaskManagerApp dashboard with task table and calendar" width="960" height="600" loading="lazy" decoding="async">
                     </div>
@@ -268,6 +278,10 @@
                             JavaFX task manager with account flow, local offline storage,
                             CSV import/export, reminders, scheduling, themes, and AI assistance.
                         </p>
+                        <div class="challenge">
+                            <h4>Working offline</h4>
+                            <p>A database outage could block an entire task list. I added local JSON storage so users can still open the planner and save changes offline.</p>
+                        </div>
                         <ul class="tags" aria-label="Technologies">
                             <li>Java</li>
                             <li>JavaFX</li>
@@ -275,13 +289,16 @@
                             <li>CSV</li>
                             <li>Gemini</li>
                         </ul>
-                        <div class="card-links">
-                            <a href="https://github.com/sames007/TaskManagerApp" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+                        <div class="card-links demo-links">
+                            <a class="btn btn-primary" href="media/taskmanager.mp4" data-demo
+                               aria-label="Guided tour for TaskManagerApp (0:17)"
+                               data-description="Five screens show sign-in, the task list and calendar, editing and reminders, the AI assistant, and how local storage keeps tasks available offline."><span aria-hidden="true">▶</span> Guided tour · 0:17</a>
+                            <a aria-label="Code for TaskManagerApp" href="https://github.com/sames007/TaskManagerApp" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
                 </article>
 
-                <article class="card" data-tags="java desktop javafx css fxml simulation testing">
+                <article id="elevator" class="card" data-tags="java video demo desktop javafx css fxml simulation testing">
                     <div class="card-media">
                         <img src="image/projects/elevator-simulation.webp" alt="Elevator Simulation with floors, elevators, and event log" width="960" height="600" loading="lazy" decoding="async">
                     </div>
@@ -292,14 +309,21 @@
                             JavaFX elevator simulator with polymorphic elevator and passenger types,
                             hall requests, destination requests, scenario controls, and smoke tests.
                         </p>
+                        <div class="challenge">
+                            <h4>Choosing when to stop</h4>
+                            <p>A call from floor 2 can mean up or down. I kept hall calls separate from destinations so a car traveling up saves down requests for its return trip.</p>
+                        </div>
                         <ul class="tags" aria-label="Technologies">
                             <li>Java</li>
                             <li>JavaFX</li>
                             <li>FXML</li>
                             <li>CSS</li>
                         </ul>
-                        <div class="card-links">
-                            <a href="https://github.com/sames007/ElevatorSimulation" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+                        <div class="card-links demo-links">
+                            <a class="btn btn-primary" href="media/elevator.mp4" data-demo
+                               aria-label="Watch demo for Elevator Simulation (0:19)"
+                               data-description="A passenger rides from Ground to floor 5. An up call on floor 2 gets picked up on the way. In the second run, a down call on floor 2 waits until the car returns."><span aria-hidden="true">▶</span> Watch demo · 0:19</a>
+                            <a aria-label="Code for Elevator Simulation" href="https://github.com/sames007/ElevatorSimulation" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
                 </article>
@@ -307,6 +331,15 @@
         </div>
         <p class="empty-state" hidden>No projects match that search or filter.</p>
     </section>
+
+    <dialog class="demo-dialog" aria-labelledby="demo-title" aria-describedby="demo-description">
+        <div class="demo-heading">
+            <h2 id="demo-title">Project walkthrough</h2>
+            <button class="btn btn-ghost" type="button" autofocus>Close</button>
+        </div>
+        <video controls playsinline preload="none" aria-labelledby="demo-title" aria-describedby="demo-description"></video>
+        <p id="demo-description"></p>
+    </dialog>
 </main>
 
 <footer class="site-footer">
