@@ -1,6 +1,6 @@
 # sames007.github.io
 
-Static GitHub Pages portfolio for Saim Sameer, a senior Computer Science student at Farmingdale State College.
+Static GitHub Pages portfolio for Saim Sameer, an entry-level software developer from Farmingdale State College.
 
 ## Contents
 
